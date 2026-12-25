@@ -1,6 +1,6 @@
 # Screming Frog SEO Spider
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/Screming-Frog-Seo-Spider)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/Screming-Frog-Seo-Spider)
 > #### Archive Раsswоrd: `2026`
 
 
